@@ -1,6 +1,6 @@
 cask "burndown" do
-  version "0.9.12"
-  sha256 "f7a5e1a0103f7ef97537b2fcb41669dcd5e7ac3c92a3628cf8d35eeb80ebc77e"
+  version "0.9.13"
+  sha256 "2f4991d5aefe2cebeda9dd9166837df94831a13204ac687477a689f3f570332a"
 
   url "https://github.com/maz0x/burndown/releases/download/v#{version}/Burndown-#{version}.zip"
   name "Burndown"
